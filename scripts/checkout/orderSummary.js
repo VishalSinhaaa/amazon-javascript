@@ -144,7 +144,7 @@ export function renderOrderSummary (){
     if(cart.length ===0){
       cartSummaryHTML =`
         <p>Your Cart is empty.</p>
-        <a class= "button-primary view-products-link" href ="amazon.html">
+        <a class= "button-primary view-products-link" href ="index.html">
         View products </a>
       `
 
